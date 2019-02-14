@@ -1,1 +1,26 @@
+## Slackトークンの取得
+出勤・退勤時のメッセージ投稿のため、Slackアプリを作成しトークンを取得します。
+
+Slackアプリを作成するため、以下のURLにアクセスし、Slackアプリケーションページを開きます。  
+[https://api.slack.com/apps](https://api.slack.com/apps)
+
+1. **Create New Appボタン**を押下します。
 ![00](images/slack/c00.png)
+
+2. **App Name**とメッセージ投稿先の**Workspace**を指定します。
+![00](images/slack/c01.png)
+
+3. メッセージ投稿の権限をSlackアプリに割り当てるため**Permissions**を開きます。
+![00](images/slack/c02.png)
+
+4. **Scopes**の**Select Permission Scopes**から**chat:write:users**(メッセージ投稿のため)と**users.profile:write**(ステータス変更のため)を追加して保存します。
+![00](images/slack/c03.png)
+
+5. **Install App to Workspaceボタン**を押下します。
+![00](images/slack/c04.png)
+
+6. 画面の内容を確認し、**Authorizeボタン**を押下します。
+![00](images/slack/c05.png)
+
+7. [MyレコーダーChromeアシスタント](https://chrome.google.com/webstore/detail/pifbdpooppfkllaiobkaoeocbfmpabaj/)から出勤・退勤メッセージの投稿やステータスの更新ができるように**OAuth Access Token**をコピーします。
+![00](images/slack/c06.png)
