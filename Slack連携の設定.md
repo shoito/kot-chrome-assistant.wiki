@@ -24,3 +24,15 @@ Slackアプリを作成するため、以下のURLにアクセスし、Slackア�
 
 7. [MyレコーダーChromeアシスタント](https://chrome.google.com/webstore/detail/pifbdpooppfkllaiobkaoeocbfmpabaj/)から出勤・退勤メッセージの投稿やステータスの更新ができるように**OAuth Access Token**をコピーします。
 ![00](images/slack/c06.png)
+
+## Chrome拡張の設定
+[MyレコーダーChromeアシスタント](https://chrome.google.com/webstore/detail/pifbdpooppfkllaiobkaoeocbfmpabaj)のChrome拡張からSlack通知ができるように連携します。
+
+1. Chromeブラウザからインストール済みの**[MyレコーダーChromeアシスタント](https://chrome.google.com/webstore/detail/pifbdpooppfkllaiobkaoeocbfmpabaj)アイコンを右クリック**します。
+![00](images/chrome/b00.png)
+
+2. コンテキストメニューから**オプション**を選択します。
+![00](images/chrome/b01.png)
+
+3. 有効にするチェックボックスにチェックを入れ、メッセージ通知先チャンネルや出勤メッセージ、退勤メッセージ、**OAuth Access Token**を入力します。
+![00](images/chrome/b02.png)
