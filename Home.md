@@ -1,1 +1,1 @@
-Welcome to the kot-chrome-assistant wiki!
+- [Slack連携の設定](https://github.com/shoito/kot-chrome-assistant/wiki/Slack%E9%80%A3%E6%90%BA%E3%81%AE%E8%A8%AD%E5%AE%9A)
