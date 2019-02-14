@@ -1,1 +1,1 @@
-![00](wiki/images/slack/c00.png)
+![00](images/slack/c00.png)
