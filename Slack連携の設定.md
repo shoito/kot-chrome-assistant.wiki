@@ -13,7 +13,7 @@ Slackアプリを作成するため、以下のURLにアクセスし、Slackア�
 3. メッセージ投稿の権限をSlackアプリに割り当てるため**Permissions**を開きます。
 ![00](images/slack/c02.png)
 
-4. **Scopes**の**Select Permission Scopes**から**chat:write:users**(メッセージ投稿のため)と**users.profile:write**(ステータス変更のため)を追加して保存します。
+4. **Scopes**の**Select Permission Scopes**から**chat:write:user**(メッセージ投稿のため)と**users.profile:write**(ステータス変更のため)を追加して保存します。
 ![00](images/slack/c03.png)
 
 5. **Install App to Workspaceボタン**を押下します。
