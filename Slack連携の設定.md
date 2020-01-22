@@ -28,7 +28,7 @@ Slackアプリを作成するため、以下のURLにアクセスし、Slackア�
 ## Chrome拡張の設定
 [MyレコーダーChromeアシスタント](https://chrome.google.com/webstore/detail/pifbdpooppfkllaiobkaoeocbfmpabaj)のChrome拡張からSlack通知ができるように連携します。
 
-1. Chromeブラウザからインストール済みの**[MyレコーダーChromeアシスタント](https://chrome.google.com/webstore/detail/pifbdpooppfkllaiobkaoeocbfmpabaj)アイコンを右クリック**します。
+1. Chromeブラウザからインストール済みの **[MyレコーダーChromeアシスタント](https://chrome.google.com/webstore/detail/pifbdpooppfkllaiobkaoeocbfmpabaj)アイコンを右クリック** します。
 ![00](images/chrome/b00.png)
 
 2. コンテキストメニューから**オプション**を選択します。
