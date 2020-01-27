@@ -13,10 +13,10 @@ Slackアプリを作成するため、以下のURLにアクセスし、Slackア�
 3. メッセージ投稿の権限をSlackアプリに割り当てるため**Permissions**を開きます。
 ![00](images/slack/c02.png)
 
-4. **Scopes**の**User Token ScopesのAdd an OAuth Scopeボタン**から**chat:write**(メッセージ投稿のため)と**users.profile:write**(ステータス変更のため)を追加して保存します(※Bot Token Scopesではありません)。
+4. **Scopes**の**User Token ScopesのAdd an OAuth Scopeボタン**から**chat:write**(メッセージ投稿のため)と**users.profile:write**(ステータス変更のため)を追加します(※Bot Token Scopesではありません)。
 ![00](images/slack/c03.png)
 
-5. **Install App to Workspaceボタン**を押下します。
+5. スコープ設定後、左の**Install App**メニューから画面遷移をし、 **Install App to Workspaceボタン**を押下します。
 ![00](images/slack/c04.png)
 
 6. 画面の内容を確認し、**Authorizeボタン**を押下します。
