@@ -7,7 +7,7 @@ Slackアプリを作成するため、以下のURLにアクセスし、Slackア�
 1. **Create New Appボタン**を押下します。
 ![00](images/slack/c00.png)
 
-2. **App Name**とメッセージ投稿先の**Workspace**を指定します。
+2. **App Name**とメッセージ投稿先の**Workspace**を指定します(**App Nameは自由に名前を付けてかまいません**)。
 ![00](images/slack/c01.png)
 
 3. メッセージ投稿の権限をSlackアプリに割り当てるため**Permissions**を開きます。
